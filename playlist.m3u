@@ -1,7 +1,8 @@
+
 #EXTM3U
 
 #EXTINF:-1 tvg-id="turbo-tv" tvg-name="Turbo TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuu2zgKGrMtIJPr41CFV1XVUeO1A2lWkgsunxFj9Aq8Q&s" group-title="Slovensko",Turbo TV
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="stvr-24" tvg-name="STVR 24" tvg-logo="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPMAAADQCAMAAADlEKeV..." group-title="Slovensko",STVR 24
+#EXTINF:-1 tvg-id="stvr-24" tvg-name="STVR 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/STV_24_%282026%29.svg/1280px-STV_24_%282026%29.svg.png?utm_source=sk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Slovensko",STVR 24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8

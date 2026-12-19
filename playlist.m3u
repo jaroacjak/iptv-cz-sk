@@ -14,6 +14,8 @@ https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="joj" tvg-name="JOJ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2IVBSy_IAtn0GXAUvWX3niX5yumIxphYQxv6l7ApUmw&s=10" group-title="Slovensko",JOJ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://www.joj.sk/
 https://live.cdn.joj.sk/live/andromeda/joj-1080.m3u8
 
 #EXTINF:-1 tvg-id="stvr-sport" tvg-name="STVR Šport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-an-0Z_tmXzI_rwiETdPczrPB_6z_B0tslt0-08h_Z1NDqTzrj-dg4s&s=10" group-title="Slovensko",STVR Šport

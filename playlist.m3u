@@ -7,7 +7,7 @@ http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="stvr2" tvg-name="STVR 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdTaZ2fr7aF-zJbZ55-REsZpuXZLDHKcgNaRtnUAkEHw&s=10" group-title="Slovensko",STVR 2
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="markiza" tvg-name="TV Markíza" tvg-logo="VLOZ_TU_DODANY_DATA_URI_LOGA" group-title="Slovensko",TV Markíza
+#EXTINF:-1 tvg-id="markiza" tvg-name="TV Markíza" tvg-logo="VLOZ_TU_DATA_URI_LOGA" group-title="Slovensko",TV Markíza
 https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
 
 #EXTINF:-1 tvg-id="stvr24" tvg-name="STVR 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/STV_24_%282026%29.svg/1280px-STV_24_%282026%29.svg.png?utm_source=sk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Slovensko",STVR 24

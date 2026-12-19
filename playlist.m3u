@@ -7,11 +7,14 @@ http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="stvr-2" tvg-name="STVR 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdTaZ2fr7aF-zJbZ55-REsZpuXZLDHKcgNaRtnUAkEHw&s=10" group-title="Slovensko",STVR 2 (DVOJKA STVR)
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="stvr-sport" tvg-name="STVR Šport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-an-0Z_tmXzI_rwiETdPczrPB_6z_B0tslt0-08h_Z1NDqTzrj-dg4s&s=10" group-title="Slovensko",STVR Šport
-http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
-
 #EXTINF:-1 tvg-id="stvr-24" tvg-name="STVR 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/STV_24_%282026%29.svg/1280px-STV_24_%282026%29.svg.png?utm_source=sk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Slovensko",STVR 24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="stvr-sport" tvg-name="STVR Šport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-an-0Z_tmXzI_rwiETdPczrPB_6z_B0tslt0-08h_Z1NDqTzrj-dg4s&s=10" group-title="Slovensko",STVR Šport
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+
 #EXTINF:-1 tvg-id="turbo-tv" tvg-name="Turbo TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuu2zgKGrMtIJPr41CFV1XVUeO1A2lWkgsunxFj9Aq8Q&s" group-title="Slovensko",Turbo TV
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="tv-povazie" tvg-name="TV Považie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSXwv5KpVYSOqwD8bUmY65_Bx8XI1RoR6XuirK7Nngg&s=10" group-title="Slovensko",TV Považie
+https://dash3.antik.sk/live/test_povazie/playlist.m3u8

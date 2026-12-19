@@ -33,4 +33,4 @@ https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 https://live.cdn.joj.sk/live/andromeda/wau-1080.m3u8
 
 #EXTINF:-1 tvg-id="ct-sport" tvg-name="ČT Šport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQu06sjXVfpvXZJuN9kciCXJTc4-5AXGNnI-6uYU6Z1P0PC8OQdqQ3kA&s=10" group-title="Česko",ČT Šport
-http://88.212.15.19/live/test_ctsport_25p/playlist.m3u8
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8

@@ -1,0 +1,5 @@
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="turbo-tv" tvg-name="Turbo TV" group-title="Slovensko",Turbo TV
+https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8

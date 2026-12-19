@@ -1,0 +1,218 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(
+        ellipse at top right,
+        #123b70,
+        transparent 45%
+    ), #061326;
+    color: #eef6ff;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    height: 72px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #061326;
+    border-bottom: 1px solid #ffffff18;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.brand b {
+    color: #55c7ff;
+}
+
+header span {
+    color: #8fb4d8;
+    font-size: 12px;
+}
+
+/* MAIN */
+
+main {
+    width: 88%;
+    max-width: 1000px;
+    margin: 70px auto;
+}
+
+/* HERO */
+
+.hero {
+    padding: 45px;
+    border-radius: 20px;
+    border: 1px solid #1b4775;
+    background: linear-gradient(
+        135deg,
+        #102f56,
+        #0a1d37
+    );
+    box-shadow: 0 25px 70px #0005;
+}
+
+.eyebrow {
+    color: #55c7ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 68px);
+    letter-spacing: -3px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.hero p {
+    color: #a8bdd5;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 20px;
+    border-radius: 9px;
+    background: linear-gradient(
+        110deg,
+        #1679f5,
+        #27b8f5
+    );
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #1685ff55;
+}
+
+.button.secondary {
+    background: #173c67;
+    border: 1px solid #2a5a8b;
+}
+
+/* IPTV FILES */
+
+.panel {
+    margin-top: 25px;
+    padding: 28px;
+    background: #0b203d;
+    border: 1px solid #1b3d64;
+    border-radius: 16px;
+}
+
+.panel h2 {
+    margin-bottom: 18px;
+    font-size: 21px;
+}
+
+.file {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5px;
+    color: white;
+    text-decoration: none;
+    border-top: 1px solid #1a3b61;
+    transition: 0.2s;
+}
+
+.file:hover {
+    background: #102b50;
+    padding-left: 12px;
+}
+
+.file b,
+.file small {
+    display: block;
+}
+
+.file small {
+    color: #91a9c5;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.file em {
+    margin-left: auto;
+    color: #59c5ff;
+    font-size: 12px;
+    font-style: normal;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #7189a7;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    header {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    main {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .hero {
+        padding: 27px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .button {
+        text-align: center;
+    }
+}
